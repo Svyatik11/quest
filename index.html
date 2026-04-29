@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- адаптація для телефону -->
+  <title>Квест іменинниці 🎯</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Квест іменинниці 🎯</h1>
+    <p>Став мітку на карті, дізнавайся куди йти щоб пройти завдання! Як тільки дійдеш до мітки — тицяй «Погнали далі 🚀»</p>
+  </header>
+
+  <main>
+    <div id="task" class="task-box"></div>
+    <div id="map"></div>
+
+    <div id="confirmation" class="hidden">
+      <p id="confirm-text"></p>
+      <button id="next-btn" onclick="nextTask()">Погнали далі 🚀</button>
+    </div>
+
+    <div id="final" class="hidden">
+      <h2>🎉 Вітаю, сонечко! Ти пройшла весь маршрут! Сподіваюсь, тобі сподобався квест, а найцікавіше — за лічені секунди!</h2>
+      <p>Твій подаруночок вже чекає на тебе. Відскануй QR‑код нижче 👇</p>
+      <img src="img/surprise.jpeg" alt="Сюрприз тут!" />
+    </div>
+  </main>
+
+  <footer>
+    <p>Люблю тебе, Хистік 💖</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
